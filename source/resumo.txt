@@ -1,0 +1,6 @@
+Sobre o Braço giratório-Arduino
+Publicado: há 27 minutos Propostas: 0
+Ideia geral: Um sistema capaz de facilitar o acesso ao conteúdo digital (aplicação de celular que estou
+desenvolvendo paralelamente), por meio da projeção da tela do celular (via Wi-Fi) nas paredes de uma
+sala, de modo responsivo à posição da cabeça do usuário do sistema, ou seja, a imagem
+projetada acompanha a posição do corpo.
